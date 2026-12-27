@@ -1,1 +1,445 @@
 
+/* =========================
+   MILIPRO TCG - COMMON STYLE
+========================= */
+
+:root {
+  --bg: #100e15;
+  --bg-light: #191522;
+  --purple: #7545a5;
+  --purple-light: #a77bd4;
+  --gold: #d5ae63;
+  --gold-light: #f0d69b;
+  --text: #f5f1fa;
+  --text-muted: #aaa2b5;
+  --border: rgba(213, 174, 99, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    Meiryo,
+    sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+  width: 100%;
+  background: rgba(16, 14, 21, 0.95);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--purple), #39234e);
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+  border-radius: 8px;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+  max-width: 1200px;
+  min-height: 470px;
+  margin: auto;
+  padding: 90px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-label,
+.section-label {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.hero h1 {
+  margin-top: 15px;
+  font-size: clamp(42px, 7vw, 76px);
+  letter-spacing: 3px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero-description {
+  margin-top: 18px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.hero-sub {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.hero-buttons {
+  margin-top: 35px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.btn {
+  min-width: 180px;
+  padding: 13px 22px;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #8c5aba, #553078);
+  border: 1px solid var(--gold);
+  color: white;
+}
+
+.btn-secondary {
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.2);
+}
+
+/* HERO DECORATION */
+
+.hero-decoration {
+  width: 280px;
+  height: 280px;
+  position: absolute;
+  right: 70px;
+  display: grid;
+  place-items: center;
+  opacity: 0.7;
+}
+
+.decoration-circle {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  box-shadow:
+    0 0 30px rgba(117, 69, 165, 0.5),
+    inset 0 0 30px rgba(117, 69, 165, 0.3);
+}
+
+.decoration-circle::before {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  border: 1px solid var(--purple-light);
+  border-radius: 50%;
+}
+
+.decoration-text {
+  color: var(--gold);
+  font-size: 60px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+/* SECTION */
+
+.section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 30px;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  margin-top: 8px;
+  font-size: 28px;
+}
+
+.section-heading > p:last-child {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* MENU CARDS */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.menu-card {
+  min-height: 220px;
+  padding: 28px;
+  background: linear-gradient(145deg, #20192c, #15121c);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.menu-number {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.menu-card h3 {
+  margin-top: 15px;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.menu-card p {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.menu-arrow {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  color: var(--gold);
+  font-size: 22px;
+}
+
+/* TOURNAMENT */
+
+.tournament {
+  padding-top: 35px;
+}
+
+.tournament-panel {
+  padding: 35px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  background: linear-gradient(135deg, #21182e, #15121b);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.panel-label {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.tournament-panel h3 {
+  margin-top: 10px;
+  font-size: 23px;
+}
+
+.tournament-panel p {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.rule-list div {
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.rule-list strong {
+  color: var(--gold-light);
+}
+
+/* NOTICE */
+
+.notice {
+  max-width: 1140px;
+  margin: 20px auto 70px;
+  padding: 20px 25px;
+  border-left: 3px solid var(--gold);
+  background: var(--bg-light);
+}
+
+.notice p {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.notice span {
+  display: block;
+  margin-top: 5px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 30px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.footer p {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.footer small {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .header-inner {
+    padding: 15px 20px;
+    flex-direction: column;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 65px 25px;
+  }
+
+  .hero-decoration {
+    right: -100px;
+    opacity: 0.18;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .section {
+    padding: 45px 20px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tournament-panel {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .notice {
+    margin: 20px 20px 50px;
+  }
+}
