@@ -1,1 +1,55 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CARD LIST | ミリプロTCG</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/cards.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <h1>MILIPRO TCG</h1>
+    <nav>
+      <a href="index.html">TOP</a>
+      <a href="cards.html">CARD LIST</a>
+      <a href="battle.html">BATTLE</a>
+      <a href="ranking.html">RANKING</a>
+    </nav>
+  </header>
+
+  <main class="card-page">
+    <h2>CARD LIST</h2>
+    <p>ミリプロTCG カード一覧</p>
+
+    <div class="card-tabs">
+      <button id="talent-tab" class="active">
+        タレントカード
+      </button>
+      <button id="event-tab">
+        イベントカード
+      </button>
+    </div>
+
+    <div class="card-search">
+      <input
+        type="text"
+        id="card-search"
+        placeholder="カード名で検索..."
+      >
+    </div>
+
+    <div id="card-list" class="card-list">
+      <p>カードデータを読み込んでいます...</p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© MILIPRO TCG FAN SITE</p>
+  </footer>
+
+</body>
+</html>
