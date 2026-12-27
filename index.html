@@ -1,1 +1,126 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ミリプロTCGの非公式ファン制作・大会管理サイト">
+  <title>ミリプロTCG | 大会管理サイト</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">M</span>
+        <span>MILIPRO <span class="gold">TCG</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" class="active">TOP</a>
+        <a href="cards.html">CARD LIST</a>
+        <a href="battle.html">BATTLE</a>
+        <a href="ranking.html">RANKING</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-label">UNOFFICIAL FAN PROJECT</p>
+        <h1>MILIPRO <span>TCG</span></h1>
+        <p class="hero-description">
+          ミリプロTCG 大会管理サイト
+        </p>
+        <p class="hero-sub">
+          対戦状況の管理から大会ランキングまで。
+        </p>
+
+        <div class="hero-buttons">
+          <a href="battle.html" class="btn btn-primary">
+            対戦を開始する
+          </a>
+          <a href="cards.html" class="btn btn-secondary">
+            カード一覧を見る
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="decoration-circle"></div>
+        <div class="decoration-text">TCG</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="section-label">CONTENTS</p>
+        <h2>サイトメニュー</h2>
+        <p>各機能はこちらから利用できます。</p>
+      </div>
+
+      <div class="menu-grid">
+        <a href="cards.html" class="menu-card">
+          <span class="menu-number">01</span>
+          <h3>CARD LIST</h3>
+          <p>登録されているタレントカード・イベントカードを確認できます。</p>
+          <span class="menu-arrow">→</span>
+        </a>
+
+        <a href="battle.html" class="menu-card">
+          <span class="menu-number">02</span>
+          <h3>BATTLE</h3>
+          <p>カード登録やHP・ATKの管理、イベント効果の処理を行います。</p>
+          <span class="menu-arrow">→</span>
+        </a>
+
+        <a href="ranking.html" class="menu-card">
+          <span class="menu-number">03</span>
+          <h3>RANKING</h3>
+          <p>大会の勝敗記録や獲得ポイント、最終順位を確認できます。</p>
+          <span class="menu-arrow">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section tournament">
+      <div class="section-heading">
+        <p class="section-label">TOURNAMENT</p>
+        <h2>大会情報</h2>
+      </div>
+
+      <div class="tournament-panel">
+        <div>
+          <p class="panel-label">TOURNAMENT SYSTEM</p>
+          <h3>大会ルール</h3>
+          <p>勝利数に応じたポイントで順位を決定します。</p>
+        </div>
+
+        <div class="rule-list">
+          <div><span>勝利</span><strong>3 POINT</strong></div>
+          <div><span>敗北</span><strong>0 POINT</strong></div>
+          <div><span>引き分け</span><strong>1 POINT</strong></div>
+          <div><span>初期HP</span><strong>10 HP</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="notice">
+      <p>NOTICE</p>
+      <span>
+        本サイトは非公式のファン制作による大会管理用ツールです。
+        公式とは一切関係ありません。
+      </span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>MILIPRO TCG FAN SITE</p>
+    <small>Unofficial Fan Project</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
